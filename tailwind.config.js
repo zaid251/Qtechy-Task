@@ -6,7 +6,9 @@ export default {
       colors: {
         "custom-bg-gray": "#2A3F58",
         "primary": "#582066",
-        "bg-light": "#F4F4F4",
+        "bt-hover": "#803294ff",
+        "bg-light": "#F4EFF6",
+        "card-bg": "#FAF9FF",
         "page-bg": "#F5F6FA",
         "optional-1": "#5C7E8E",
         "yellow-1": "#FBBC05",
@@ -35,7 +37,7 @@ export default {
         "5xl": ["48px", { lineHeight: "48px" }],
         "6xl": ["60px", { lineHeight: "50px"}]
       },
-    },
+  },
     screens: {
       xs: "475px", // Example for extra small screens
       sm: "640px",
@@ -45,6 +47,7 @@ export default {
       xl: "1280px",
       "2xl": "1536px",
     },
+  
   },
   plugins: [require("@tailwindcss/line-clamp")],
 };

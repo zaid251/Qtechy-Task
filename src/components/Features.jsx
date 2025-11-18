@@ -31,13 +31,13 @@ const Features = () => {
       </h2>
 
   
-      <p className="text-secondary lg:max-w-sm md:max-w-sm sm:max-w-xs mx-auto text-sm mb-4">
+      <p className="text-secondary mt-4 mx-auto max-w-[16rem] sm:max-w-sm md:max-w-xs lg:max-w-sm text-sm mb-4">
         Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
         et dolore magna aliqua.
       </p>
 
 
-      <p className="text-primary text-sm mb-12 font-semibold cursor-pointer flex items-center justify-center gap-1">
+      <p className="text-primary text-sm mb-10 font-semibold cursor-pointer flex items-center justify-center gap-1">
         Compare all pro features <FaArrowRight className="mt-[3px]" />
       </p>
 
@@ -47,15 +47,14 @@ const Features = () => {
             key={index}
             className="flex flex-col items-center text-center p-6 md:p-8 rounded-2xl bg-transparent"
           >
-            {/* Icon */}
-            <div className="flex items-center justify-center rounded-full bg-[#F4EFF6] h-12 w-12 mb-4">
+      
+            <div className="flex items-center justify-center rounded-full bg-bg-light h-12 w-12 mb-4">
               <img src={f.img} alt={f.title} className="h-5 w-5" />
             </div>
 
-            {/* Title */}
             <h4 className="font-semibold text-base mb-2">{f.title}</h4>
 
-            <p className="text-secondary text-sm leading-snug max-w-[300px] text-center mx-auto">
+            <p className="text-secondary text-sm leading-snug max-w-[250px] lg:max-w-[300px] text-center mx-auto">
               {f.text}
             </p>
           </div>

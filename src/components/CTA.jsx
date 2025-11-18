@@ -4,8 +4,8 @@ import { MdOutlineHeadset } from "react-icons/md";
 
 export default function Cta() {
   return (
-    <section className="text-center py-12 px-6 md:px-20 rounded-t-3xl">
-      <h2 className="font-manrope lg:text-3xl md:text-4xl font-medium mb-6 lg:max-w-[28rem] md:max-w-[33rem] mx-auto">
+    <section className="text-center py-8 px-6 md:py-5 md:px-20 lg:py-14 rounded-t-3xl">
+      <h2 className="font-manrope text-3xl lg:text-3xl md:text-4xl font-medium mb-6 lg:max-w-[28rem] md:max-w-[33rem] mx-auto">
         Unlock Limitless Possibilities with Our New Card Solutions
       </h2>
       

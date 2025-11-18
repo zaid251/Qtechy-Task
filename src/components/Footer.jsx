@@ -7,7 +7,6 @@ const Footer = () => {
   return (
     <footer className="text-black px-6 md:px-10 py-12 md:py-16 border-t border-gray-400">
 
-      {/* Top text */}
       <div className="text-left md:text-center font-semibold max-w-md mx-auto mb-12 md:mb-16">
         <h3 className="text-xl font-bold mb-3">ModeUI</h3>
         <p className="text-gray-500 text-sm">
@@ -16,7 +15,6 @@ const Footer = () => {
         </p>
       </div>
 
-      {/* Links section */}
       <div
         className="
           flex flex-col                       
@@ -27,7 +25,6 @@ const Footer = () => {
         "
       >
 
-        {/* LEFT SIDE */}
         <div className="flex flex-col gap-10 md:col-span-1 lg:flex-row lg:gap-20">
 
           <div className="text-left">
@@ -61,7 +58,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* RIGHT SIDE */}
         <div className="flex flex-col gap-10 md:col-span-1 lg:flex-row lg:gap-20">
 
           <div className="text-left">
@@ -87,15 +83,13 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Social icons (ALWAYS CENTERED) */}
-      <div className="flex justify-center gap-6 mb-6 mx-auto">
+      <div className="flex justify-start md:justify-center gap-6 mb-5 mx-auto">
         <img src={frame} alt="github" />
         <img src={Social} alt="linkedin" />
         <img src={discord} alt="discord" />
       </div>
 
-      {/* Copyright (ALWAYS CENTERED) */}
-      <p className="text-center mx-auto text-xs text-gray-600">
+      <p className="text-left md:text-center max-w-[10rem] md:max-w-none text-xs text-gray-600">
         © 2025 ModeUI Inc. All Rights Reserved.
       </p>
 
