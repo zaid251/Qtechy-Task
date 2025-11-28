@@ -5,7 +5,7 @@ import discord from "../assets/discord.png";
 
 const Footer = () => {
   return (
-    <footer className="text-black px-6 md:px-10 py-12 md:py-16 border-t border-gray-400">
+    <footer className="text-black px-6 md:px-10 py-12 md:py-16 border-t border-gray-200">
 
       <div className="text-left md:text-center font-semibold max-w-md mx-auto mb-12 md:mb-16">
         <h3 className="text-xl font-bold mb-3">ModeUI</h3>
@@ -17,15 +17,15 @@ const Footer = () => {
 
       <div
         className="
-          flex flex-col                       
-          md:grid md:grid-cols-2             
-          lg:flex lg:flex-row lg:justify-center lg:flex-wrap  
-          gap-10 lg:gap-20 
-          mb-12 md:mb-16 text-sm
+          flex flex-col
+          md:grid md:grid-cols-2
+          lg:flex lg:flex-row lg:justify-center lg:flex-wrap
+          gap-16 lg:gap-24
+          mb-12 md:mb-16 lg:text-sm md:text-xl lg:max-w-full md:max-w-[390px]
         "
       >
 
-        <div className="flex flex-col gap-10 md:col-span-1 lg:flex-row lg:gap-20">
+        <div className="flex flex-col gap-16 md:col-span-1 lg:flex-row lg:gap-24">
 
           <div className="text-left">
             <h4 className="font-bold mb-3">Company</h4>
@@ -40,7 +40,7 @@ const Footer = () => {
           <div className="text-left">
             <h4 className="font-bold mb-3">Product</h4>
             <ul className="space-y-2 text-gray-500 font-semibold">
-              <li>Figma Design</li>
+              <li>Figma Design System</li>
               <li>iOS Kit</li>
               <li>Android Kit</li>
               <li>Wireframe</li>
@@ -58,15 +58,15 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="flex flex-col gap-10 md:col-span-1 lg:flex-row lg:gap-20">
+        <div className="flex flex-col gap-16 md:col-span-1 lg:flex-row lg:gap-24">
 
           <div className="text-left">
             <h4 className="font-bold mb-3">Legal</h4>
             <ul className="space-y-2 text-gray-500 font-semibold">
               <li>Privacy Policy</li>
-              <li>Terms</li>
+              <li>Terms & Conditions</li>
               <li>Disclaimer</li>
-              <li>Affiliate</li>
+              <li>Affiliate Programme</li>
             </ul>
           </div>
 

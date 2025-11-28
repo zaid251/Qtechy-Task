@@ -10,7 +10,7 @@ export default function Cta() {
       </h2>
       
       <div className="flex flex-col md:flex-row justify-center gap-1">
-        <button className="bg-primary text-white text-sm px-4 py-2 rounded-lg hover:bg-[#582046] transition flex items-center justify-center gap-2 w-full md:w-auto">
+        <button className="bg-primary text-white text-sm px-4 py-2 rounded-lg hover:bg-primary transition flex items-center justify-center gap-2 w-full md:w-auto">
           Unlock your Card <FiCreditCard />
         </button>
         

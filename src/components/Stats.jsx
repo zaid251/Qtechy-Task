@@ -13,9 +13,9 @@ export default function Stats() {
       {stats.map((s, i) => (
         <div key={i}>
           <h3 className="font-manrope text-4xl md:text-3xl font-medium text-primary mb-2">{s.num}</h3>
-          <p className="font-semibold text-gray-700 text-xs mb-1">{s.label}</p>
+          <p className="font-semibold text-Neutral-50 text-sm mb-1">{s.label}</p>
 
-          <p className="text-secondary text-xs max-w-[130px] sm:max-w-[120px] md:max-w-[180px] mx-auto">
+          <p className="text-secondary text-sm max-w-[130px] sm:max-w-[120px] md:max-w-[180px] mx-auto">
             consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
           </p>
         </div>

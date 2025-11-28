@@ -13,7 +13,7 @@ export default function Logos() {
   return (
     <div className="flex flex-wrap justify-center items-center gap-6 md:gap-12 px-6 md:px-20 bg-white">
       {logos.map((src, i) => (
-        <img key={i} src={src} alt={`brand-${i}`} className="h-[23px] w-[73px] object-contain" />
+        <img key={i} src={src} alt={`brand-${i}`} className="h-[20px] w-[73px] object-contain" />
       ))}
     </div>
   );

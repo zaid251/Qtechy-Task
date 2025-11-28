@@ -49,10 +49,10 @@ const Features = () => {
           >
       
             <div className="flex items-center justify-center rounded-full bg-bg-light h-12 w-12 mb-4">
-              <img src={f.img} alt={f.title} className="h-5 w-5" />
+              <img src={f.img} alt={f.title} className="h-6 w-6" />
             </div>
 
-            <h4 className="font-semibold text-base mb-2">{f.title}</h4>
+            <h4 className="font-semibold text-base mb-2 text-Neutral-50">{f.title}</h4>
 
             <p className="text-secondary text-sm leading-snug max-w-[250px] lg:max-w-[300px] text-center mx-auto">
               {f.text}

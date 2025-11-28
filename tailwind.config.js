@@ -6,6 +6,7 @@ export default {
       colors: {
         "custom-bg-gray": "#2A3F58",
         "primary": "#582066",
+        "Neutral-50": "#121417",
         "bt-hover": "#803294ff",
         "bg-light": "#F4EFF6",
         "card-bg": "#FAF9FF",
